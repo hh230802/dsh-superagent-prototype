@@ -39,3 +39,5 @@ Read the numbered documents in order; each builds only on the ones before it.
 ## License
 
 [MIT](LICENSE)
+
+部署环境：Windows 11 + WSL2 Ubuntu。
